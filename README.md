@@ -32,7 +32,6 @@ Quick Links:
 sudo apt install git python3-pip python3-setuptools python3-smbus
 ```
 
-<<<<<<< Updated upstream
 ### robot-hat library
 
 ```bash
@@ -133,59 +132,3 @@ sudo python3 gpt_examples/gpt_spider.py --keyboard
 # Without image analysis
 sudo python3 gpt_examples/gpt_spider.py --keyboard --no-img
 ```
-
-----------------------------------------------
-
-## About SunFounder
-
-SunFounder is a technology company focused on Raspberry Pi and Arduino open source community development. Committed to the promotion of open source culture, we strives to bring the fun of electronics making to people all around the world and enable everyone to be a maker. Our products include learning kits, development boards, robots, sensor modules and development tools. In addition to high quality products, SunFounder also offers video tutorials to help you make your own project. If you have interest in open source or making something cool, welcome to join us!
-
-----------------------------------------------
-
-## Contact us
-
-website:
-    www.sunfounder.com
-
-E-mail:
-    service@sunfounder.com, support@sunfounder.com
-=======
-## Custom Fork Notes
-
-This is a custom fork of the Sunfounder Picrawler spider robot library, enhanced with AI-powered features for interactive spider behavior.
-
-### Custom Features
-- **AI Spider Robot (gpt_examples/)**: Full integration with OpenAI Assistant API for voice/keyboard interaction, camera vision, and natural language responses
-- **Preset Actions**: 18 animated actions including wave_hand, shake_hand, fighting, excited, play_dead, nod, shake_head, look_up/down, warm_up, push_up, and dance
-- **Gait Library**: Complete motion planning with standing-state checking and leg coordination
-
-### Current Status
-✅ Core picrawler library fully functional with all built-in actions  
-✅ AI spider with GPT integration fully working  
-⚠️ sounds_dict is empty - no sound effects implemented yet  
-⚠️ Some actions commented out (dance, turn_left, turn_right, look_left, look_right) - may need investigation  
-⚠️ move_list_add dict has placeholder 'my action': None for custom action registration
-
-### Setup
-```bash
-git clone --depth 1 https://github.com/sunfounder/picrawler.git
-cd picrawler
-sudo python3 setup.py install
-
-# Install dependencies
-sudo pip3 install -U openai openai-whisper SpeechRecognition --break-system-packages
-sudo apt install python3-pyaudio sox
-```
-
-### Running the AI Spider
-```bash
-# Voice input (with camera)
-sudo python3 gpt_examples/gpt_spider.py
-
-# Keyboard input
-sudo python3 gpt_examples/gpt_spider.py --keyboard
-
-# Without image analysis
-sudo python3 gpt_examples/gpt_spider.py --keyboard --no-img
-```
->>>>>>> Stashed changes
